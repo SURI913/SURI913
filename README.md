@@ -87,7 +87,23 @@ public:
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white">
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
 </p>
+
+<!-- ANDROID_PROJECTS_START -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛋️ <a href="https://github.com/SURI913/Roomit">Roomit · 루밋</a></h4>
+      <p>AR 기반 가구 쇼핑 앱</p>
+      <p>
+        <a href="https://github.com/SURI913/Roomit"><img src="https://img.shields.io/badge/View_Project-203A43?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+        <a href="https://app.notion.com/p/moro913/Roomit-bf89ecf95b7182ec824781f26e73b95e"><img src="https://img.shields.io/badge/Documentation-554539?style=flat-square&logo=notion&logoColor=white" alt="Notion"></a>
+      </p>
+    </td>
+  </tr>
+</table>
+<!-- ANDROID_PROJECTS_END -->
 
 <br>
 
@@ -142,7 +158,6 @@ public:
 <img src="https://img.shields.io/badge/Algorithms-2C3E50?style=for-the-badge&logo=thealgorithms&logoColor=white">
 <img src="https://img.shields.io/badge/AI%20%26%20ML-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
 <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
 </p>
   
 
