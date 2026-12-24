@@ -201,9 +201,9 @@ public:
 <a href="https://solved.ac/moro913/">
   <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=moro913">
 </a>
-<span>
-  <img src="http://mazandi.herokuapp.com/api?handle=moro913&theme=warm"/>
-</span>
+<a href="https://solved.ac/profile/moro913">
+  <img src="https://mazandi.herokuapp.com/api?handle=moro913&theme=warm" alt="Solved.ac Grass"/>
+</a>
 
 </div>
 
