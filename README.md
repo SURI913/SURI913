@@ -202,7 +202,7 @@ public:
   <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=moro913">
 </a>
 <a href="https://solved.ac/profile/moro913">
-  <img src="https://mazandi.herokuapp.com/api?handle=moro913&theme=warm" alt="Solved.ac Grass"/>
+  <img src="https://codegrass.vercel.app/api/grass?handle=moro913&style=classic&size=half&color=amber" alt="Solved.ac Grass"/>
 </a>
 
 </div>
